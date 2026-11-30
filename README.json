@@ -90,7 +90,7 @@
             "open_issues": 54,
             "owner": "kiloreux",
             "repo": "awesome-robotics",
-            "stars": 7332,
+            "stars": 7334,
             "topics": [
               "robotics"
             ]
@@ -155,7 +155,7 @@
             "open_issues": 15,
             "owner": "Ly0n",
             "repo": "awesome-robotic-tooling",
-            "stars": 3930,
+            "stars": 3931,
             "topics": [
               "aerospace",
               "artificial-intelligence",
@@ -197,7 +197,7 @@
             "open_issues": 10,
             "owner": "jslee02",
             "repo": "awesome-robotics-libraries",
-            "stars": 3124,
+            "stars": 3125,
             "topics": [
               "awesome",
               "awesome-list",
@@ -252,7 +252,7 @@
             "open_issues": 2,
             "owner": "robot-descriptions",
             "repo": "awesome-robot-descriptions",
-            "stars": 1710,
+            "stars": 1712,
             "topics": [
               "awesome",
               "awesome-list",
@@ -385,11 +385,11 @@
                 "id": 567038244,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T08:12:22Z",
-                "open_issues": 419,
+                "last_commit": "2026-11-29T16:06:37Z",
+                "open_issues": 430,
                 "owner": "isaac-sim",
                 "repo": "IsaacLab",
-                "stars": 8745,
+                "stars": 8753,
                 "topics": [
                   "isaac-sim",
                   "omniverse-kit-extension",
@@ -411,11 +411,11 @@
                 "id": 439439857,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T04:20:19Z",
+                "last_commit": "2026-11-29T04:55:22Z",
                 "open_issues": 315,
                 "owner": "StanfordVL",
                 "repo": "BEHAVIOR-1K",
-                "stars": 1812,
+                "stars": 1813,
                 "topics": [
                   "benchmark",
                   "embodied-ai",
@@ -441,7 +441,7 @@
                 "open_issues": 69,
                 "owner": "unitreerobotics",
                 "repo": "unitree_mujoco",
-                "stars": 1317,
+                "stars": 1318,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:28:27.857Z"
@@ -462,7 +462,7 @@
                 "open_issues": 17,
                 "owner": "abizovnuralem",
                 "repo": "go2_omniverse",
-                "stars": 1097,
+                "stars": 1098,
                 "topics": [
                   "digitaltwins",
                   "g1",
@@ -602,10 +602,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T18:26:55Z",
-                "open_issues": 70,
+                "open_issues": 72,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4445,
+                "stars": 4449,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -629,7 +629,7 @@
                 "open_issues": 38,
                 "owner": "Farama-Foundation",
                 "repo": "Gymnasium-Robotics",
-                "stars": 1937,
+                "stars": 1934,
                 "topics": [
                   "d4rl",
                   "gymnasium",
@@ -657,7 +657,7 @@
                 "open_issues": 69,
                 "owner": "robocasa",
                 "repo": "robocasa",
-                "stars": 1894,
+                "stars": 1896,
                 "topics": [
                   "humanoid-robot",
                   "physics-simulation",
@@ -937,7 +937,7 @@
                 "open_issues": 33,
                 "owner": "benelot",
                 "repo": "pybullet-gym",
-                "stars": 885,
+                "stars": 884,
                 "topics": [
                   "openai-gym",
                   "pybullet",
@@ -1057,11 +1057,11 @@
                 "id": 712225112,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T23:33:38Z",
-                "open_issues": 160,
+                "last_commit": "2026-11-29T16:25:35Z",
+                "open_issues": 162,
                 "owner": "Genesis-Embodied-AI",
                 "repo": "genesis-world",
-                "stars": 30332,
+                "stars": 30334,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:28:27.857Z"
@@ -1078,11 +1078,11 @@
                 "id": 748713144,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T18:59:30Z",
-                "open_issues": 1055,
+                "last_commit": "2026-11-29T21:10:11Z",
+                "open_issues": 1076,
                 "owner": "huggingface",
                 "repo": "lerobot",
-                "stars": 29138,
+                "stars": 29159,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:28:27.857Z"
@@ -1103,7 +1103,7 @@
                 "open_issues": 27,
                 "owner": "carlosferrazza",
                 "repo": "humanoid-bench",
-                "stars": 807,
+                "stars": 808,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:28:27.857Z"
@@ -1211,7 +1211,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T00:50:51.649Z",
+    "last_updated": "2026-11-30T01:39:13.004Z",
     "original_repository_info": {
       "archived": false,
       "description": "This repo contains a curative list of robot learning (mainly for manipulation) resources.",
